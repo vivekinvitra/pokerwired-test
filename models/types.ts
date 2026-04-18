@@ -66,4 +66,5 @@ export enum RoutePath {
   PROMO_CODES = '/promo-codes',
   NEWS = '/news',
   CATEGORY = '/category/:slug',
+  INFLUENCE_AI = '/influence-ai',
 }
