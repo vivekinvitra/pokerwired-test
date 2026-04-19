@@ -42,7 +42,6 @@ const Layout: React.FC<LayoutProps> = ({ children }) => {
     { name: 'Reviews', path: RoutePath.REVIEWS },
     { name: 'Promo Codes', path: RoutePath.PROMO_CODES },
     { name: 'News', path: RoutePath.NEWS },
-    { name: '✨ InfluenceAI', path: RoutePath.INFLUENCE_AI },
   ];
 
   return (

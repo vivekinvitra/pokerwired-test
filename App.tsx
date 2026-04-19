@@ -11,7 +11,6 @@ import News from './app/news/page';
 import NewsDetail from './app/news/[id]/page';
 import PokerSites from './app/poker-sites/page';
 import Category from './pages/Category'; // Keeping Category as legacy page for now
-import InfluenceAI from './app/influence-ai/page';
 import { RoutePath } from './models/types';
 
 function App() {
@@ -28,7 +27,6 @@ function App() {
           <Route path={RoutePath.NEWS} element={<News />} />
           <Route path="/news/:id" element={<NewsDetail />} />
           <Route path={RoutePath.CATEGORY} element={<Category />} />
-          <Route path={RoutePath.INFLUENCE_AI} element={<InfluenceAI />} />
         </Routes>
       </Layout>
     </HashRouter>
